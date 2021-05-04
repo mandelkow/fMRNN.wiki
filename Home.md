@@ -4,4 +4,6 @@ The capacity of our RNN models to extract multiple target waveforms, which are n
 
 The figure below illustrates that the target waveforms (dotted lines) were predicted well (solid lines) from the undersampled input data (solid dots), as long as the input noise was low (y-axis: SD ranging from 0.0 to 1.0).
 
-![Fig.1](Fig/HilPhaRnd_YYh.svg)
+<!-- ![Fig.1](https://github.com/mandelkow/fMRNN/blob/master/Fig/HilPhaRnd_YYh.png) -->
+<img src="https://github.com/mandelkow/fMRNN/blob/master/Fig/HilPhaRnd_YYh.png" height=600/>
+
